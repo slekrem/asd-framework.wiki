@@ -60,3 +60,15 @@ Dieser Leitfaden unterteilt die Funktionen in die folgenden Gruppen:
 - [Shadow DOM.]() Shadow DOM bietet einen lokalen, gekapselten DOM-Baum für Ihr Element. Polymer kann automatisch einen Schattenbaum für Ihr Element aus einer DOM-Vorlage erstellen und füllen.
 - [Ereignisse.]() Polymer bietet eine deklarative Syntax, um Event-Hörer an Shadow-DOM-Kinder anzuhängen. Es bietet auch eine optionale Bibliothek zur Behandlung von Gestenereignissen.
 - [Datensystem.]() Das Polymersystem stellt eine Datenbindung für Eigenschaften und Attribute, Eigenschaftsbeobachter und berechnete Eigenschaften bereit.
+
+# Polymer ausprobieren
+Polymer macht es einfach, Webkomponenten deklarativ zu erstellen.
+
+Neue Webentwickler können einfach benutzerdefinierte HTML-Elemente auf einer Webseite mit Markup hinzufügen. Es ist wie die Verwendung der HTML-Tags, mit denen Sie bereits vertraut sind:
+
+```html
+<h1>A heading!</h1>
+```
+```html
+<fancy-thing>A fancy thing!</fancy-thing>
+```
